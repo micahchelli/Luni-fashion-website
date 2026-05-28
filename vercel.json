@@ -1,0 +1,9 @@
+{
+  "outputDirectory": ".",
+  "framework": null,
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/%20Luni%20website%20.html" }
+  ]
+}
